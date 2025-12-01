@@ -1,0 +1,33 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<h2>Task 3: Image Gallery</h2>
+
+<div style="background: #f9f9f9; padding: 20px; border: 1px solid #ddd;">
+    <h3>Upload New Image</h3>
+    <form method="post" enctype="multipart/form-data">
+        {% csrf_token %}
+        {{ form.as_p }}
+        <button type="submit">Upload Image</button>
+    </form>
+</div>
+
+<hr>
+
+<h3>Gallery</h3>
+<div style="display: flex; flex-wrap: wrap; gap: 20px;">
+    {% for item in images %}
+    <div style="border: 1px solid #ccc; padding: 10px; text-align: center;">
+        {% if item.image %}
+            <img src="{{ item.image.url }}" alt="{{ item.title }}" style="max-width: 200px; height: auto; display: block;">
+        {% else %}
+            <p>No Image</p>
+        {% endif %}
+        
+        <p><strong>{{ item.title }}</strong></p>
+    </div>
+    {% empty %}
+    <p>No images uploaded yet.</p>
+    {% endfor %}
+</div>
+{% endblock %}

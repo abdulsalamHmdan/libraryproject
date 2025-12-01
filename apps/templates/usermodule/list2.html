@@ -1,0 +1,44 @@
+{% extends 'base.html' %} {% block content %}
+<h2>Task 2: Many-to-Many List</h2>
+<a href="{% url 'add_student2' %}" class="btn">Add Student (M2M)</a>
+<hr />
+
+<table
+  border="1"
+  cellpadding="10"
+  style="border-collapse: collapse; width: 100%"
+>
+  <thead>
+    <tr>
+      <th>Name</th>
+      <th>Age</th>
+      <th>Addresses (Cities)</th>
+    </tr>
+  </thead>
+  <tbody>
+    {% for student in students %}
+    <tr>
+      <td>{{ student.name }}</td>
+      <td>{{ student.age }}</td>
+      <td>
+        {% for addr in student.addresses.all %}
+        <span style="background: #eee; padding: 2px 5px; border-radius: 3px">
+          {{ addr.city }}
+        </span>
+        <span style="background: #eee; padding: 2px 5px; border-radius: 3px; display: inline;">
+          {% if addr.image %}
+          <img
+            src="{{ addr.image.url }}"
+            style="max-width: 200px; height: auto; display: inline;"
+          />
+          {% else %}
+          <p>No Image</p>
+          {% endif %}
+        </span>
+        {% empty %} No addresses {% endfor %}
+      </td>
+    </tr>
+    {% endfor %}
+  </tbody>
+</table>
+{% endblock %}
