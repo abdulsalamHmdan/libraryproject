@@ -1,0 +1,129 @@
+.link-container {
+    padding: 20px;
+    text-align: center;
+}
+
+.link-1 {
+    background-color: #BFF1BF;
+    color: #DE3323;
+}
+
+.link-2 {
+    background-color: #555555;
+    color: #F3D94C;
+}
+
+.link-3 {
+    background-color: #000000;
+    color: #fff;
+}
+
+a.styled-link {
+    display: block;
+    padding: 12px;
+    margin: 10px auto;
+    width: 350px;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 5px;
+    font-family: Arial, sans-serif;
+}
+
+a.styled-link:visited {
+    background-color: #0056b3;
+}
+
+a.styled-link:hover {
+    text-decoration: underline;
+}
+
+a.styled-link:active {
+    background-color: #d90429;
+    transform: translateY(1px);
+}
+
+
+
+
+
+
+
+h1.styled-header {
+    text-align: center;
+    color: green;
+    font-family: 'Georgia', serif;
+    background-color: #F4F5DF;
+    padding: 15px;
+    border-bottom: 2px solid #ccc;
+}
+
+.format-container {
+    width: 80%;
+    margin: 20px auto;
+    line-height: 1.8;
+    direction: ltr;
+}
+
+.format-container p {
+    border-bottom: 1px dotted #eee;
+    padding-bottom: 5px;
+}
+
+.list-container h1 {
+    background-color: #749C9F;
+    color: #fff;
+
+}
+.list-container {
+    width: 70%;
+    margin: 20px auto;
+    font-family: 'Helvetica Neue', sans-serif;
+    line-height: 1.7;
+}
+
+
+
+.table-container {
+    width: 90%;
+    margin: 20px auto;
+    font-family: Arial, sans-serif;
+}
+
+h2 {
+    text-align: center;
+    color: #444;
+}
+
+table.fruit-table {
+    margin: 20px auto;
+    border: 1px solid #ddd;
+}
+
+table.fruit-table th,
+table.fruit-table td {
+    border: 1px solid #000;
+    padding: 8px;
+    text-align: left;
+}
+
+table.fruit-table th {
+    background-color: #f2f2f2;
+}
+
+table.fruit-table .total-row {
+    font-weight: bold;
+    background-color: #f9f9f9;
+}
+
+table.complex-table {
+    width: 100%;
+    margin: 30px auto;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+table.complex-table th,
+table.complex-table td {
+    border: 1px solid #999;
+    padding: 10px;
+}

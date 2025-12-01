@@ -1,0 +1,61 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>List of Books</title>
+    <meta name="keywords" content="Books, recent, Learning, library">
+    <meta name="description" content="Books website">
+    <meta name="author" content="author name">
+    <link rel="icon" href="{% static 'img/qu-icon.png' %}">
+    <link rel="stylesheet" href="{% static 'css/styles.css' %}"> <!-- include css file -->
+    <meta charset="UTF-8">
+    <style>
+        /* add internal css */
+        h1 {
+            color: green;
+        }
+
+        h2 {
+            color: lightskyblue;
+        }
+
+        p {
+            font-family: verdana;
+            font-size: 20px;
+        }
+    </style>
+
+</head>
+
+<body>
+    <div class="topnav"> <!-- add class attribute -->
+        <a href="{% url 'books.index' %}">Home</a>
+        <a class="active" href="{% url 'books.list_books' %}">List Books</a>
+        <a href="{% url 'books.aboutus' %}">About</a>
+    </div>
+
+    <h1>List of Books</h1>
+
+    <a href="{% url 'books.view_one_book' 1 %}">
+        <h2>Internet & World Wide Web How to Program</h2>
+    </a>
+    <a href="{% url 'books.view_one_book' 1 %}"><img src="{% static 'img/book1.jpg' %}" alt="Book1 img desc" width="200"
+            height="200"></a>
+    <hr>
+    <a href="{% url 'books.view_one_book' 2 %}">
+        <h2>C++ How to Program, Late Objects Version</h2>
+    </a>
+    <a href="{% url 'books.view_one_book' 2 %}"><img src="{% static 'img/book2.jpg' %}" alt="Book1 img desc" width="200"
+            height="200"></a>
+    <hr>
+    <a href="{% url 'books.view_one_book' 3 %}">
+        <h2>Images in Another Folder</h2>
+    </a>
+    <a href="{% url 'books.view_one_book' 3 %}"><img src="{% static 'img/book3.jpg' %}" alt="Book1 img desc" width="200"
+            height="200"></a>
+    <hr>
+
+</body>
+
+</html>
